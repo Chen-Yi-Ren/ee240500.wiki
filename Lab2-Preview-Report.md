@@ -11,6 +11,7 @@
 * **Questions about the topic or our lab**
     目前沒有任何問題。
 
+
 ### OS kernel and file system
 * **Introduction**  
   首先還是先下載檔案和解壓縮，並把檔案複製到SD卡上，一樣要記得在SD卡上分割出16MB的fat並記得要把lba那格打勾，接著一樣把SD卡插進板子上，此時如果你的板子啟動成功就會出現"nitrogen6x login"，登錄成功後就是要設定板子的IP位子跟GATE，並確認是否連線成功，全部完成後可以試著用RAMDISK來登錄看看，基本上是差不多，只是要安裝一些東西而已。
