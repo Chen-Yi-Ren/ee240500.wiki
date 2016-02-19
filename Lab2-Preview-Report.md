@@ -10,7 +10,7 @@
    這可以說是這堂實驗課的基本，要是沒有事先把這些程式安裝並設定好，在這之後的實驗中必定會狀況百出，導致之後無法在時間內做完實驗，因此必須先確保整個流程的正確性，以防留下後患。
 * **Questions about the topic or our lab**
     目前沒有任何問題。
-
+*
 
 ### OS kernel and file system
 * **Introduction**  
@@ -19,3 +19,4 @@
    之後的課程中會需要用到遠程操控的東西，因此必須要先安裝這些東西來為未來的實驗來鋪設。
 * **Questions about the topic or our lab**
      目前沒有任何問題。
+*
