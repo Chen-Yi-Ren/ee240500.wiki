@@ -6,11 +6,11 @@
 ### Linux device driver
 * **Introduction**  
   Linux device driver是介於實體設備和程式間的一個橋樑，他記本上是屬於kernel，根據其類型，又可以分成3種，分別是「character device driver」、「block device driver」、「network device driver」，這三個的主要判別方法就是data傳輸的方法，首先是「character device driver」跟「block device driver」，他們兩個傳輸data的方法都是用硬體傳送，不過前者傳送時data的數量是不固定的，而後者傳送時卻會一次傳送固定數量的data過去硬體，相較於前面兩者，「network device driver」則是使用網路這個媒介來運輸data，也因此叫做「network device driver」。
- 另外就device driver又分成兩種，分別是「virtual device driver」跟「physical device driver」，前者主要是透過system call來跟硬體乎動，而後者則是透過I/O port來存取並控制實體硬體裝置。
+  另外就device driver又分成兩種，分別是「virtual device driver」跟「physical device driver」，前者主要是透過system call來跟硬體乎動，而後者則是透過I/O port來存取並控制實體硬體裝置。
 * **Related parts of our lab**  
  本實驗室用的是「character device driver」的scull，藉由透過使用device driver，使我們更了解硬體跟程式間到底是怎麼形成互動的。
-* **Questions about the topic or our lab**
- 目前沒有喔。
+* **Questions about the topic or our lab**  
+  目前沒有喔。
 
 ### GPIO and I2C
 * **Introduction**  
