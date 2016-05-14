@@ -2,17 +2,17 @@
 ## with 陳奐宇
   
 ### software & hardware
-* software
-** OpenCV
-** Propller C
+* software  
+** OpenCV  
+** Propller C  
 
 * hardware
-** Webcam
-** Boe-Bot Robot
-** Nitrogen6x
-** 超音波sensor
-** XBee
-** 光敏電阻
+** Webcam  
+** Boe-Bot Robot  
+** Nitrogen6x  
+** 超音波sensor  
+** XBee  
+** 光敏電阻  
 
 ### Schematic or flow diagram of your system  
  我們要模擬一個自動駕駛系統在城市跑的狀況，分別有這些功能：  
